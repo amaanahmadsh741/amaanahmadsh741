@@ -23,14 +23,14 @@
 <div align="center">
   <img width="100%" src="https://raw.githubusercontent.com/username" alt="DevOps Shack Banner" />
 </div>
-
+https://internshala.com/student/dashboard
 ---
 
 ## 👨‍💻 About Me
 
 <p>
-  <img src="https://img.shields.io/badge/Name-Aditya%20Jaiswal-1f6feb?style=for-the-badge" alt="Name: Aman Ahmad " />
-  <img src="https://img.shields.io/badge/Experience-7%2B%20Years-2ea44f?style=for-the-badge" alt="Experience: 6 Months of DevOps" />
+  <img src="https://img.shields.io/badge/Name-Amaan%20Ahmad-1f6feb?style=for-the-badge" alt="Name: Aman Ahmad " />
+  <img src="https://img.shields.io/badge/Experience-6%2B%20Months-2ea44f?style=for-the-badge" alt="Experience: 6 Months of DevOps" />
   <img src="https://img.shields.io/badge/Location-India-ff9933?style=for-the-badge" alt="Location: India" />
 </p>
 
