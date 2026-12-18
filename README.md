@@ -1,9 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:070B14,45:102C46,100:6546A5&text=AMAAN%20AHMAD&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=DevOps%20%7C%20Cloud%20%7C%20Automation%20Engineer&descAlignY=61&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:070B14,45:102C46,100:6546A5&text=AMAN%20AHMAD&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=DevOps%20%7C%20Cloud%20%7C%20Automation%20Engineer&descAlignY=61&descSize=18" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2000&pause=1000&color=00F5D4&center=true&vCenter=true&width=700&height=45&lines=AMAAN+AHMAD;DevOps+Engineer;AWS+%7C+Cloud+%7C+Automation;BUILD+%E2%80%A2+AUTOMATE+%E2%80%A2+DEPLOY" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2000&pause=1000&color=00F5D4&center=true&vCenter=true&width=700&height=45&lines=AMAN+AHMAD;DevOps+Engineer;AWS+%7C+Cloud+%7C+Automation;BUILD+%E2%80%A2+AUTOMATE+%E2%80%A2+DEPLOY" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github)](https://github.com/amaanahmadsh741)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/amaan-ahmad-74663a218/)
@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Amaan Ahmad**, an aspiring **DevOps, Cloud & Automation Engineer** passionate about cloud infrastructure, automation, CI/CD pipelines, containerization, and Linux.
+Hello! I'm **Aman Ahmad**, an aspiring **DevOps, Cloud & Automation Engineer** passionate about cloud infrastructure, automation, CI/CD pipelines, containerization, and Linux.
 
 I enjoy learning new technologies, building practical skills, automating workflows, troubleshooting infrastructure, and exploring cloud platforms.
 
@@ -48,23 +48,19 @@ I enjoy learning new technologies, building practical skills, automating workflo
 ### 🏗️ Infrastructure as Code & Automation
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=terraform,ansible,python,bash" alt="Automation Tools" />
+<img src="https://skillicons.dev/icons?i=terraform,python,bash" alt="Automation Tools" />
 </div>
 
 ### 🐧 Operating Systems & Web Servers
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,nginx" alt="Operating Systems" />
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,nginx,apache" alt="Operating Systems" />
 </div>
 
 ### 📊 Monitoring & Observability
 
 <div align="center">
-
 <img src="https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white" alt="Datadog" />
-<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
-<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
-
 </div>
 
 ---
@@ -141,11 +137,11 @@ I enjoy learning new technologies, building practical skills, automating workflo
 
 ---
 
-## 🌱 Contribution Graph
+## 📈 Contribution Graph
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amaanahmadsh741&theme=github_dark" width="100%" alt="Contribution Summary" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amaanahmadsh741&theme=github_dark" width="100%" alt="GitHub Contribution Graph" />
 
 </div>
 
@@ -202,6 +198,8 @@ I enjoy learning new technologies, building practical skills, automating workflo
 </a>
 
 </div>
+
+---
 
 <div align="center">
 
