@@ -20,12 +20,6 @@
 
 ---
 
-<div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/username" alt="DevOps Shack Banner" />
-</div>
-https://internshala.com/student/dashboard
----
-
 ## 👨‍💻 About Me
 
 <p>
@@ -62,9 +56,9 @@ Alongside my corporate IT career, I do **Freelancing for Planning 2d Plan of res
 <img src="https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white" alt="Datadog" />
 </p>
 
-- 👨‍💻 Projects: [github.com/jaiswaladi246](https://github.com/jaiswaladi246)
+- 👨‍💻 GitHub Account: [github.com/amaanahmadsh741](https://github.com/amaanahmadsh741)
 - 💬 Ask me about **DevOps, Linux, AWS, Git, Docker, Kubernetes, Data Dog, Jenkins, Terraform, Python, Shell Script, Azure, GCP**
-- 📧 Email: (mailto:amaanahmadsh741@gmail.com)
+- 📧 Email: amaanahmadsh741@gmail.com
 
 ---
 
