@@ -71,9 +71,6 @@ Alongside my corporate IT career, I do **Freelancing for Planning 2d Plan of res
 </p>
 
 ### Development and Automation
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,mysql,nginx,postman&perline=12" alt="Development and automation technologies" />
 </p>
 
 ### DevOps Ecosystem
@@ -101,7 +98,7 @@ Alongside my corporate IT career, I do **Freelancing for Planning 2d Plan of res
 ├── Python for DevOps
 ```
 
-  </a>
+</a>
 </p>
 
 ---
