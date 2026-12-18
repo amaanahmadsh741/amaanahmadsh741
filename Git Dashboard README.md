@@ -150,15 +150,9 @@ Alongside my corporate IT career, I do **Freelancing for Planning 2d Plan of res
 <p align="center">
   <a href="https://linkedin.com/in/amaanahmadsh741">
 </p>
-
 ---
-
 <div align="center">
-
 ### Helping people crack DevOps with practical, real-world knowledge.
-
-```text
-Build • Automate • Secure • Scale
 ```
 
 **⭐ Follow [amaanahmadsh741 ](https://github.com/amaanahmadsh741) for practical DevOps projects**
