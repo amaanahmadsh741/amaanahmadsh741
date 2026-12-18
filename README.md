@@ -114,23 +114,9 @@ Alongside my corporate IT career, I do **Freelancing for Planning 2d Plan of res
 ---
 
 ## `$ git streak`
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=amaanahmadsh741&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
-
----
-
-## `$ git log --graph --all`
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=amaanahmadsh741&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution graph" />
-</p>
----
 <p align="center">
   <a href="https://linkedin.com/in/amaanahmadsh741">
 </p>
----
-
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=amaanahmadsh741&" alt="amaanahmadsh741" /></p>
 
