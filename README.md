@@ -131,11 +131,6 @@ Alongside my corporate IT career, I do **Freelancing for Planning 2d Plan of res
   <a href="https://linkedin.com/in/amaanahmadsh741">
 </p>
 ---
-<div align="center">
-### Helping people crack DevOps with practical, real-world knowledge.
-```
-
-**⭐ Follow [amaanahmadsh741 ](https://github.com/amaanahmadsh741) for practical DevOps projects**
 
 </div> src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
 
