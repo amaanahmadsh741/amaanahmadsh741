@@ -132,7 +132,5 @@ Alongside my corporate IT career, I do **Freelancing for Planning 2d Plan of res
 </p>
 ---
 
-</div> src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
-
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=amaanahmadsh741&" alt="amaanahmadsh741" /></p>
 
