@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:070B14,45:102C46,100:6546A5&text=AMAN%20AHMAD&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=DevOps%20%7C%20Cloud%20%7C%20Automation%20Engineer&descAlignY=61&descSize=18" width="100%" />
 
@@ -13,12 +12,6 @@
 <a href="https://www.linkedin.com/in/amaan-ahmad-74663a218/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
-<a href="mailto:amaanahmadsh741@gmail.com?subject=Contact%20from%20GitHub">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.instagram.com/maq_design.studio/">
-<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
 
 </div>
 
@@ -27,15 +20,16 @@
 ## 👨‍💻 About Me
 
 Hello! I'm **Aman Ahmad**, an aspiring **DevOps, Cloud & Automation Engineer** passionate about cloud infrastructure, automation, CI/CD pipelines, containerization, and Linux.
+My contact email is: amaanahmadsh741@gmail.com
 
 I enjoy learning new technologies, building practical skills, automating workflows, troubleshooting infrastructure, and exploring cloud platforms.
 
 - ☁️ Learning AWS Cloud Services and Infrastructure.
-- 🐧 Practicing Linux Administration and Shell Scripting.
+- 🐧 Practising Linux Administration and Shell Scripting.
 - 🐳 Exploring Docker and Containerization.
 - ☸️ Learning Kubernetes and Container Orchestration.
 - ⚙️ Learning Infrastructure as Code using Terraform.
-- 🔄 Practicing CI/CD pipelines using Jenkins.
+- 🔄 Practising CI/CD pipelines using Jenkins.
 - 🐍 Exploring Python for Automation.
 - 📊 Learning Monitoring and Observability.
 - 🌐 Exploring Microsoft Azure and Google Cloud Platform.
@@ -192,19 +186,11 @@ I enjoy learning new technologies, building practical skills, automating workflo
 
 ---
 
-## 📬 Connect With Me
+## 🤝 Connect With Me
 
 <div align="center">
 
 ### Let's Connect and Collaborate!
-
-<a href="mailto:amaanahmadsh741@gmail.com?subject=Contact%20from%20GitHub%20Profile&body=Hello%20Aman%2C">
-<img src="https://img.shields.io/badge/EMAIL-SEND%20MESSAGE-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send Email" />
-</a>
-
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=amaanahmadsh741@gmail.com&su=Contact%20from%20GitHub%20Profile&body=Hello%20Aman%2C">
-<img src="https://img.shields.io/badge/GMAIL-OPEN%20GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Open Gmail" />
-</a>
 
 <a href="https://github.com/amaanahmadsh741">
 <img src="https://img.shields.io/badge/GITHUB-FOLLOW-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -214,19 +200,11 @@ I enjoy learning new technologies, building practical skills, automating workflo
 <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
-<a href="https://www.instagram.com/maq_design.studio/">
-<img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-
 <br/><br/>
-
-**📧 Email:** [amaanahmadsh741@gmail.com](mailto:amaanahmadsh741@gmail.com)
 
 **🌐 GitHub:** [github.com/amaanahmadsh741](https://github.com/amaanahmadsh741)
 
 **💼 LinkedIn:** [Connect with me](https://www.linkedin.com/in/amaan-ahmad-74663a218/)
-
-**📸 Instagram:** [@maq_design.studio](https://www.instagram.com/maq_design.studio/)
 
 </div>
 
