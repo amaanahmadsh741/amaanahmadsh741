@@ -136,17 +136,7 @@ Alongside my corporate IT career, I do **Freelancing for Planning 2d Plan of res
   <img src="https://img.shields.io/badge/Webinars-Available-2ea44f?style=for-the-badge" alt="Webinars Available" />
   <img src="https://img.shields.io/badge/YouTube%20Collabs-Open-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Collaborations Open" />
 </p>
-
-- 🎤 Guest sessions and technical webinars
-- 🤝 DevOps project collaborations
-- 🎥 YouTube collaborations
-- 💼 DevOps consulting
-- 🧭 Technical mentorship
-
 ---
-
-## `$ connect --with-me`
-
 <p align="center">
   <a href="https://linkedin.com/in/amaanahmadsh741">
 </p>
