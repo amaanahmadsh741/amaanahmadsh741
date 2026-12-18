@@ -2,7 +2,7 @@
 
 # Hey Everyone 👋, I'm Aman Ahmad
 
-### DevOps & Cloud Engineer
+### DevOps Engineer
 
 <a href="https://github.com/amaanahmadsh741">
   <img src="https://img.shields.io/github/followers/amaanahmadsh741?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" />
