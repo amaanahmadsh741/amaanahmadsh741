@@ -1,4 +1,4 @@
-
+````html
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:070B14,45:102C46,100:6546A5&text=AMAN%20AHMAD&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=DevOps%20%7C%20Cloud%20%7C%20Automation%20Engineer&descAlignY=61&descSize=18" width="100%" />
@@ -7,7 +7,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github)](https://github.com/amaanahmadsh741)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/amaan-ahmad-74663a218/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amaanahmadsh741@gmail.com)
+[![Email](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amaanahmadsh741@gmail.com?subject=Contact%20from%20GitHub%20Profile&body=Hello%20Aman%2C)
 
 </div>
 
@@ -82,23 +82,19 @@ I enjoy learning new technologies, building practical skills, automating workflo
 │  [10] Azure & Google Cloud Platform                 │
 │                                                      │
 └─────────────── BUILD • SHIP • IMPROVE ───────────────┘
-```
+````
 
 ---
 
 ## 🚀 Learning Journey
 
-<div align="center">
+\<div align="center">
 
-<img src="https://img.shields.io/badge/AWS-Cloud%20Learning-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-Containerization-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+\<img src="[https://img.shields.io/badge/AWS-Cloud%20Learning-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-Cloud%20Learning-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Docker-Containerization-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-Containerization-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white](https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge\&logo=kubernetes\&logoColor=white)" />
 
-<img src="https://img.shields.io/badge/Terraform-Infrastructure%20as%20Code-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
-<img src="https://img.shields.io/badge/Jenkins-CI%2FCD-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-System%20Administration-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+\<img src="[https://img.shields.io/badge/Terraform-Infrastructure%20as%20Code-7B42BC?style=for-the-badge&logo=terraform&logoColor=white](https://img.shields.io/badge/Terraform-Infrastructure%20as%20Code-7B42BC?style=for-the-badge\&logo=terraform\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Jenkins-CI%2FCD-D24939?style=for-the-badge&logo=jenkins&logoColor=white](https://img.shields.io/badge/Jenkins-CI%2FCD-D24939?style=for-the-badge\&logo=jenkins\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Linux-System%20Administration-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-System%20Administration-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" />
 
-</div>
+\</div>
 
 ### My Learning Goals
 
@@ -117,53 +113,53 @@ I enjoy learning new technologies, building practical skills, automating workflo
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+\<div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=amaanahmadsh741&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=00F5D4&icon_color=7C5CFC&text_color=C9D1D9" alt="GitHub Statistics" />
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=amaanahmadsh741&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=00F5D4&icon_color=7C5CFC&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=amaanahmadsh741\&show_icons=true\&hide_border=true\&theme=tokyonight\&bg_color=0D1117\&title_color=00F5D4\&icon_color=7C5CFC\&text_color=C9D1D9)" alt="GitHub Statistics" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amaanahmadsh741&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9" alt="Top Languages" />
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=amaanahmadsh741&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=amaanahmadsh741\&layout=compact\&hide_border=true\&theme=tokyonight\&bg_color=0D1117\&title_color=00F5D4\&text_color=C9D1D9)" alt="Top Languages" />
 
-</div>
+\</div>
 
 ---
 
 ## 🔥 GitHub Streak
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=amaanahmadsh741&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=7C5CFC&currStreakLabel=00F5D4" width="80%" alt="GitHub Streak" />
+\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=amaanahmadsh741&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=7C5CFC&currStreakLabel=00F5D4](https://github-readme-streak-stats.herokuapp.com/?user=amaanahmadsh741\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00F5D4\&fire=7C5CFC\&currStreakLabel=00F5D4)" width="80%" alt="GitHub Streak" />
 
-</div>
+\</div>
 
 ---
 
 ## 📈 Contribution Graph
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amaanahmadsh741&theme=github_dark" width="100%" alt="GitHub Contribution Graph" />
+\<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amaanahmadsh741&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amaanahmadsh741\&theme=github_dark)" width="100%" alt="GitHub Contribution Graph" />
 
-</div>
+\</div>
 
 ---
 
 ## 🐍 GitHub Contribution Snake
 
-<div align="center">
+\<div align="center">
 
-<img src="https://raw.githubusercontent.com/amaanahmadsh741/amaanahmadsh741/output/github-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
+\<img src="[https://raw.githubusercontent.com/amaanahmadsh741/amaanahmadsh741/output/github-snake-dark.svg](https://raw.githubusercontent.com/amaanahmadsh741/amaanahmadsh741/output/github-snake-dark.svg)" width="100%" alt="GitHub Contribution Snake" />
 
-</div>
+\</div>
 
 ---
 
 ## 👀 Profile Visitors
 
-<div align="center">
+\<div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=amaanahmadsh741&color=00F5D4&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Visitors" />
+\<img src="[https://komarev.com/ghpvc/?username=amaanahmadsh741&color=00F5D4&style=for-the-badge&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=amaanahmadsh741\&color=00F5D4\&style=for-the-badge\&label=PROFILE+VIEWS)" alt="Profile Visitors" />
 
-</div>
+\</div>
 
 ---
 
@@ -183,30 +179,41 @@ I enjoy learning new technologies, building practical skills, automating workflo
 
 ## 📬 Connect With Me
 
-<div align="center">
+\<div align="center">
 
-<a href="mailto:amaanahmadsh741@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+### Let's Connect and Collaborate!
 
-<a href="https://github.com/amaanahmadsh741">
-<img src="https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github" alt="GitHub" />
-</a>
+\<a href="mailto\:amaanahmadsh741\@gmail.com?subject=Contact%20from%20GitHub&body=Hello%20Aman%2C"> \<img src="[https://img.shields.io/badge/EMAIL-SEND%20MESSAGE-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-SEND%20MESSAGE-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Send Email" /> \</a>
 
-<a href="https://www.linkedin.com/in/amaan-ahmad-74663a218/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
+\<a href="[https://mail.google.com/mail/?view=cm&fs=1&to=amaanahmadsh741@gmail.com&su=Contact%20from%20GitHub%20Profile&body=Hello%20Aman%2C](https://mail.google.com/mail/?view=cm\&fs=1\&to=amaanahmadsh741@gmail.com\&su=Contact%20from%20GitHub%20Profile\&body=Hello%20Aman%2C)" target="\_blank"> \<img src="[https://img.shields.io/badge/GMAIL-OPEN%20GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/GMAIL-OPEN%20GMAIL-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Open Gmail" /> \</a>
 
-</div>
+\<a href="[https://github.com/amaanahmadsh741](https://github.com/amaanahmadsh741)"> \<img src="[https://img.shields.io/badge/GITHUB-FOLLOW-161B22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-FOLLOW-161B22?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" /> \</a>
+
+\<a href="[https://www.linkedin.com/in/amaan-ahmad-74663a218/](https://www.linkedin.com/in/amaan-ahmad-74663a218/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" /> \</a>
+
+\<a href="[https://www.instagram.com/maq_design.studio/](https://www.instagram.com/maq_design.studio/)" target="\_blank"> \<img src="[https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram" /> \</a>
+
+\<br/>\<br/>
+
+**📧 Email:** [amaanahmadsh741@gmail.com](mailto\:amaanahmadsh741@gmail.com)
+
+**🌐 GitHub:** [github.com/amaanahmadsh741](https://github.com/amaanahmadsh741)
+
+**💼 LinkedIn:** [Connect with me](https://www.linkedin.com/in/amaan-ahmad-74663a218/)
+
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:6546A5,50:102C46,100:070B14&section=footer" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=110&color=0:6546A5,50:102C46,100:070B14&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=110\&color=0:6546A5,50:102C46,100:070B14\&section=footer)" width="100%" />
 
 **BUILD • AUTOMATE • DEPLOY • REPEAT**
 
-</div>
+\</div>
 
-<!-- PROFILE README END -->
+\<!-- PROFILE README END -->
+
+```
+```
