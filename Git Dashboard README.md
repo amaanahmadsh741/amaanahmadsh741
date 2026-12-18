@@ -126,16 +126,6 @@ Alongside my corporate IT career, I do **Freelancing for Planning 2d Plan of res
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=amaanahmadsh741&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution graph" />
 </p>
-
----
-
-## 🤝 Open to Collaborations
-
-<p>
-  <img src="https://img.shields.io/badge/Guest%20Sessions-Available-2ea44f?style=for-the-badge" alt="Guest Sessions Available" />
-  <img src="https://img.shields.io/badge/Webinars-Available-2ea44f?style=for-the-badge" alt="Webinars Available" />
-  <img src="https://img.shields.io/badge/YouTube%20Collabs-Open-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Collaborations Open" />
-</p>
 ---
 <p align="center">
   <a href="https://linkedin.com/in/amaanahmadsh741">
