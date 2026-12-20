@@ -19,10 +19,11 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Aman Ahmad**, an aspiring **DevOps, Cloud & Automation Engineer** passionate about cloud infrastructure, automation, CI/CD pipelines, containerization, and Linux.
-My contact email is: amaanahmadsh741@gmail.com
+Hello! I'm **Aman Ahmad**, an aspiring **DevOps, Cloud & Automation Engineer** with a strong interest in cloud technologies, infrastructure automation, CI/CD workflows, containerization, and Linux systems.
 
-I enjoy learning new technologies, building practical skills, automating workflows, troubleshooting infrastructure, and exploring cloud platforms.
+I am passionate about expanding my technical knowledge, gaining hands-on experience, developing real-world projects, streamlining processes through automation, solving infrastructure challenges, and exploring modern cloud technologies.
+
+**Contact:** [amaanahmadsh741@gmail.com](mailto:amaanahmadsh741@gmail.com)
 
 - ☁️ Learning AWS Cloud Services and Infrastructure.
 - 🐧 Practising Linux Administration and Shell Scripting.
