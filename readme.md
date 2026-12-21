@@ -1,11 +1,10 @@
-
-<div align="center">
+ <div align="center">
 
 <!-- ANIMATED HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050816,25:142850,55:274690,80:576CBC,100:00F5D4&text=AMAAN%20AHMAD&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=DEVOPS%20%7C%20CLOUD%20%7C%20AUTOMATION%20ENGINEER&descSize=16&descAlignY=60&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050816,20:101B3D,45:243B75,70:6246EA,100:00F5D4&text=AMAAN%20AHMAD&fontSize=62&fontColor=FFFFFF&fontAlignY=38&desc=DEVOPS%20%7C%20CLOUD%20%7C%20AUTOMATION%20ENGINEER&descSize=17&descAlignY=60&animation=fadeIn" width="100%"/>
 
 <!-- TYPING ANIMATION -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2500&pause=900&color=00F5D4&center=true&vCenter=true&width=750&height=55&lines=Welcome+to+my+GitHub+Profile!;Aspiring+DevOps+Engineer;AWS+%7C+Linux+%7C+Cloud+Computing;Learning+%E2%80%A2+Building+%E2%80%A2+Automating;Build+%7C+Deploy+%7C+Repeat" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2200&pause=700&color=00F5D4&center=true&vCenter=true&width=800&height=60&lines=Welcome+to+my+GitHub+Profile!;Aspiring+DevOps+Engineer;AWS+%7C+Linux+%7C+Cloud+Computing;Learning+%E2%80%A2+Building+%E2%80%A2+Automating;Build+%7C+Deploy+%7C+Repeat" alt="Typing Animation"/>
 
 <br/>
 
@@ -103,7 +102,7 @@ I enjoy exploring new technologies, developing practical technical skills, build
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:102C46,100:6546A5&text=MY%20DEVOPS%20LEARNING%20JOURNEY&fontColor=FFFFFF&fontSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:050816,25:142850,55:6246EA,100:00F5D4&text=MY%20DEVOPS%20LEARNING%20JOURNEY&fontColor=FFFFFF&fontSize=21&animation=fadeIn" width="100%"/>
 
 </div>
 
@@ -156,9 +155,9 @@ Some of my project goals:
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=amaanahmadsh741&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=7C5CFC&text_color=FFFFFF&rank_icon=github" alt="GitHub Statistics"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=amaanahmadsh741&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5D4&icon_color=9B72FF&text_color=FFFFFF&rank_icon=github" alt="GitHub Statistics"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amaanahmadsh741&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=FFFFFF" alt="Top Languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amaanahmadsh741&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5D4&text_color=FFFFFF" alt="Top Languages"/>
 
 </div>
 
@@ -168,7 +167,7 @@ Some of my project goals:
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=amaanahmadsh741&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=7C5CFC&currStreakLabel=00F5D4" width="85%" alt="GitHub Streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=amaanahmadsh741&theme=tokyonight&hide_border=true&background=050816&ring=00F5D4&fire=9B72FF&currStreakLabel=00F5D4&sideLabels=9B72FF&dates=8B9BB4" width="85%" alt="GitHub Streak"/>
 
 </div>
 
@@ -213,7 +212,7 @@ Some of my project goals:
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=80&color=0:102C46,100:6546A5&text=LET'S%20BUILD%20SOMETHING%20GREAT&fontColor=FFFFFF&fontSize=21" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=95&color=0:050816,30:142850,65:6246EA,100:00F5D4&text=LET'S%20BUILD%20SOMETHING%20GREAT&fontColor=FFFFFF&fontSize=23&animation=fadeIn" width="100%"/>
 
 <br/>
 
@@ -238,7 +237,7 @@ Some of my project goals:
 <!-- ANIMATED FOOTER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:6546A5,50:102C46,100:050816&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:00F5D4,35:6246EA,70:142850,100:050816&section=footer" width="100%"/>
 
 </div>
 
