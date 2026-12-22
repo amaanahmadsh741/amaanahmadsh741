@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:070B14,45:102C46,100:6546A5&text=AMAN%20AHMAD&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=DevOps%20%7C%20Cloud%20%7C%20Automation%20Engineer&descAlignY=61&descSize=18" width="100%" />
 
@@ -34,6 +35,16 @@ I am passionate about expanding my technical knowledge, gaining hands-on experie
 - 🐍 Exploring Python for Automation.
 - 📊 Learning Monitoring and Observability.
 - 🌐 Exploring Microsoft Azure and Google Cloud Platform.
+
+---
+
+## 🚀 Complete DevOps Workflow with AWS Services
+
+<div align="center">
+
+<img src="./assets/devops-workflow-aws.webp" width="100%" alt="Complete DevOps Workflow with AWS Services" />
+
+</div>
 
 ---
 
@@ -220,3 +231,4 @@ I am passionate about expanding my technical knowledge, gaining hands-on experie
 </div>
 
 <!-- PROFILE README END -->
+
