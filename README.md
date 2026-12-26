@@ -80,7 +80,7 @@ I am passionate about expanding my technical knowledge, gaining hands-on experie
 
 <div align="center">
 
-<img src="./assets/devops-workflow-aws.webp" width="100%" alt="Complete DevOps Workflow with AWS Services"/>
+<img src="./assets/devops-workflow-aws.webp" width="50%" alt="Complete DevOps Workflow with AWS Services"/>
 
 </div>
 
